@@ -3,6 +3,7 @@ import LoanCalculator
 
 import AdPlaceholder
   from "../components/AdPlaceholder";
+  import HeroWithCalculator from "@/components/HeroWithCalculator";
 
 export default function HomePage() {
    console.log({
@@ -11,34 +12,11 @@ export default function HomePage() {
   });
   return (
      
-    <main className="container-custom py-16">
-
-      <h1
-        className="
-        text-5xl
-        font-bold
-        mb-4
-      "
-      >
-        
-        Smart Loan Calculator Hub
-      </h1>
-
-      <p
-        className="
-        text-lg
-        text-gray-600
-      "
-      >
-        Calculate monthly payments,
-        interest costs,
-        and total repayment amounts instantly.
-      </p>
-
-      <LoanCalculator />
-
-      <AdPlaceholder />
-
+    <main>
+      <HeroWithCalculator
+        title="Estimate Your Monthly Loan Payment Instantly"
+        description="Enter loan amount, interest rate, and term to see your real monthly cost."
+      />
     </main>
   );
 }

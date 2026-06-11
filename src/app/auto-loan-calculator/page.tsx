@@ -3,7 +3,7 @@ import LoanCalculator
 
 import PageHero
   from "@/components/PageHero";
-
+import CalculatorLayout from "@/components/CalculatorLayout";
 import AdPlaceholder
   from "@/components/AdPlaceholder";
 import FAQSection
@@ -28,7 +28,7 @@ import FAQSection
       );
 export default function Page() {
   return (
-    <main className="container-custom">
+   <CalculatorLayout>
 
       <PageHero
         title="Auto Loan Calculator"
@@ -37,16 +37,16 @@ export default function Page() {
 
       <LoanCalculator />
 
-      <AdPlaceholder />
+     
        <SEOContent
-         title="Loan Calculator"
+         title="Auto Loan Calculator"
       />
-      <AdPlaceholder />
+    
        <FAQSection
        faqs={defaultFaqs}
         />
-     <RelatedCalculators />
+     
 
-    </main>
+     </CalculatorLayout>
   );
 }

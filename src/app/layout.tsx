@@ -1,7 +1,27 @@
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+import "@/styles/globals.css";
+
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  console.log("Header =", Header);
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html lang="en" >
+
+      <body className="bg-white text-gray-900">
+
+      { <Header /> }
+
+        {children}
+
+        {<Footer /> }
+
+      </body>
+
     </html>
   );
 }

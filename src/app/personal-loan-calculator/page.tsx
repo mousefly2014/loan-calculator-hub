@@ -3,7 +3,7 @@ import LoanCalculator
 
 import PageHero
   from "@/components/PageHero";
-
+import CalculatorLayout from "@/components/CalculatorLayout";
 import AdPlaceholder
   from "@/components/AdPlaceholder";
 
@@ -12,9 +12,6 @@ import AdPlaceholder
     
     import SEOContent
     from "@/components/SEOContent";
-    
-    import RelatedCalculators
-    from "@/components/RelatedCalculators";
     
     import { defaultFaqs }
     from "@/data/faqs";
@@ -31,24 +28,23 @@ export default function Page() {
   console.log("PageHero =", typeof PageHero, PageHero);
 
   return (
-    <main className="container-custom">
-<PageHero
+
+      <CalculatorLayout>
+
+     <PageHero
         title="Personal Loan Calculator"
         description="Calculate personal loan payments and interest."
       />
 
       <LoanCalculator />
-
-      <AdPlaceholder />
-       <SEOContent
+      <SEOContent
        title="Personal Loan Calculator"
         />
-           <AdPlaceholder />
-            <FAQSection
+      <FAQSection
              faqs={defaultFaqs}
-            />
-            <RelatedCalculators />
-
-    </main>
+       />
+        
+  </CalculatorLayout>
+   
   );
 }

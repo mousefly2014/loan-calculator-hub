@@ -6,7 +6,7 @@ export default function SEOContent({
   title,
 }: Props) {
   return (
-    <section className="mt-20 prose max-w-none">
+    <section className="mt-20 border p-6">
 
       <h2>
         What Is a {title}?

@@ -6,7 +6,7 @@ import PageHero
 
 import AdPlaceholder
   from "@/components/AdPlaceholder";
-
+import CalculatorLayout from "@/components/CalculatorLayout";
   import FAQSection
 from "@/components/FAQSection";
 
@@ -31,25 +31,20 @@ createPageMetadata(
 
 export default function Page() {
   return (
-    <main className="container-custom">
+    <CalculatorLayout>
 
       <PageHero
         title="Loan Calculator"
         description="Calculate monthly payments and total loan costs."
       />
-
       <LoanCalculator />
-
-      <AdPlaceholder />
        <SEOContent
         title="Loan Calculator"
       />
-        <AdPlaceholder />
-           <FAQSection
+      <FAQSection
         faqs={defaultFaqs}
       />
-        <RelatedCalculators />
 
-    </main>
+     </CalculatorLayout>
   );
 }
